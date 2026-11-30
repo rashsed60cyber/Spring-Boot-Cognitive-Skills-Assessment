@@ -1,4 +1,4 @@
-# GitHub Repository: [[PASTE YOUR GITHUB REPOSITORY URL HERE]](https://github.com/rashsed60cyber/Spring-Boot-Cognitive-Skills-Assessment)
+# GitHub Repository:https://github.com/rashsed60cyber/Spring-Boot-Cognitive-Skills-Assessment/edit/main/README.md
 
 # Spring Boot Cognitive Skills Assessment — Solutions
 
